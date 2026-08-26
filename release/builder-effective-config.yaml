@@ -1,0 +1,24 @@
+directories:
+  output: release
+  buildResources: build
+appId: com.clinic.radiologyreport
+productName: 影像诊断报告系统
+files:
+  - filter:
+      - dist/**
+      - electron/**
+extraResources:
+  - from: public/moban.xml
+    to: moban.xml
+win:
+  target:
+    - portable
+    - nsis
+portable:
+  artifactName: 影像诊断报告系统-便携版-${version}.exe
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  artifactName: 影像诊断报告系统-安装版-${version}.exe
+electronVersion: 31.7.7

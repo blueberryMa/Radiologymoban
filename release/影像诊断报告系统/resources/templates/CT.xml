@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <Item>
+    <TID>1</TID>
+    <USERID></USERID>
+    <PID>-200</PID>
+    <TITLE>CT 实例模板</TITLE>
+    <STUDYDEVICEID>1</STUDYDEVICEID>
+    <CONTENTCONTENTS>0</CONTENTCONTENTS>
+    <FREQUENTUSE>0</FREQUENTUSE>
+    <CONTENT><![CDATA[]]></CONTENT>
+
+    <Item>
+      <TID>101</TID>
+      <USERID></USERID>
+      <PID>1</PID>
+      <TITLE>头颅 CT 平扫（示例）</TITLE>
+      <STUDYDEVICEID>1</STUDYDEVICEID>
+      <CONTENTCONTENTS>1</CONTENTCONTENTS>
+      <FREQUENTUSE>0</FREQUENTUSE>
+      <CONTENT><![CDATA[{title:DESCRIBE,描述}
+脑实质密度未见明显异常，脑室、脑池系统形态、大小及位置未见明显异常，脑沟、脑裂未见明显增宽，中线结构居中。
+{title:DIAGNOSE,诊断}
+头颅 CT 平扫未见明显异常。
+{title:ADVICE,建议}
+请结合临床，必要时随诊复查。
+{title:VIEWUNDERMICROSCOPE,镜下见}
+]]></CONTENT>
+    </Item>
+
+    <Item>
+      <TID>102</TID>
+      <USERID></USERID>
+      <PID>1</PID>
+      <TITLE>脑梗死（示例）</TITLE>
+      <STUDYDEVICEID>1</STUDYDEVICEID>
+      <CONTENTCONTENTS>1</CONTENTCONTENTS>
+      <FREQUENTUSE>0</FREQUENTUSE>
+      <CONTENT><![CDATA[{title:DESCRIBE,描述}
+右侧基底节区见片状低密度影，边界欠清，范围约【】×【】mm，邻近脑沟变浅，余脑实质密度未见明显异常；脑室系统未见明显扩大，中线结构居中。
+{title:DIAGNOSE,诊断}
+右侧基底节区脑梗死（急性期待排，建议结合 DWI）。
+{title:ADVICE,建议}
+建议进一步 MRI 检查及神经内科会诊。
+{title:VIEWUNDERMICROSCOPE,镜下见}
+]]></CONTENT>
+    </Item>
+
+    <Item>
+      <TID>103</TID>
+      <USERID></USERID>
+      <PID>1</PID>
+      <TITLE>胸部 CT 平扫（示例）</TITLE>
+      <STUDYDEVICEID>1</STUDYDEVICEID>
+      <CONTENTCONTENTS>1</CONTENTCONTENTS>
+      <FREQUENTUSE>0</FREQUENTUSE>
+      <CONTENT><![CDATA[{title:DESCRIBE,描述}
+双肺纹理清晰，肺野内未见明显渗出、实变或结节影；气管及主支气管通畅；纵隔内未见明显肿大淋巴结；心脏及大血管形态未见明显异常；双侧胸膜腔未见积液。
+{title:DIAGNOSE,诊断}
+胸部 CT 平扫未见明显异常。
+{title:ADVICE,建议}
+请结合临床，必要时随诊。
+{title:VIEWUNDERMICROSCOPE,镜下见}
+]]></CONTENT>
+    </Item>
+
+    <Item>
+      <TID>104</TID>
+      <USERID></USERID>
+      <PID>1</PID>
+      <TITLE>肺结节（示例）</TITLE>
+      <STUDYDEVICEID>1</STUDYDEVICEID>
+      <CONTENTCONTENTS>1</CONTENTCONTENTS>
+      <FREQUENTUSE>0</FREQUENTUSE>
+      <CONTENT><![CDATA[{title:DESCRIBE,描述}
+右肺上叶见一磨玻璃密度结节影，大小约【】mm，边缘尚清，内部密度尚均匀；余肺野未见明显异常密度影；纵隔及肺门淋巴结未见明显肿大。
+{title:DIAGNOSE,诊断}
+右肺上叶磨玻璃结节，建议随诊观察。
+{title:ADVICE,建议}
+建议 3-6 个月复查胸部 CT 对比变化。
+{title:VIEWUNDERMICROSCOPE,镜下见}
+]]></CONTENT>
+    </Item>
+
+    <Item>
+      <TID>105</TID>
+      <USERID></USERID>
+      <PID>1</PID>
+      <TITLE>上腹部 CT 平扫（示例）</TITLE>
+      <STUDYDEVICEID>1</STUDYDEVICEID>
+      <CONTENTCONTENTS>1</CONTENTCONTENTS>
+      <FREQUENTUSE>0</FREQUENTUSE>
+      <CONTENT><![CDATA[{title:DESCRIBE,描述}
+肝脏大小、形态未见明显异常，肝实质密度均匀；胆囊未见明显结石影；胰腺、脾脏及双肾形态、密度未见明显异常；腹腔未见明显游离积液。
+{title:DIAGNOSE,诊断}
+上腹部 CT 平扫未见明显异常。
+{title:ADVICE,建议}
+请结合临床，必要时随诊复查。
+{title:VIEWUNDERMICROSCOPE,镜下见}
+]]></CONTENT>
+    </Item>
+
+    <Item>
+      <TID>106</TID>
+      <USERID></USERID>
+      <PID>1</PID>
+      <TITLE>肝脏囊肿（示例）</TITLE>
+      <STUDYDEVICEID>1</STUDYDEVICEID>
+      <CONTENTCONTENTS>1</CONTENTCONTENTS>
+      <FREQUENTUSE>0</FREQUENTUSE>
+      <CONTENT><![CDATA[{title:DESCRIBE,描述}
+肝右叶见一类圆形低密度影，边界清楚，密度均匀，大小约【】×【】mm，CT 值约 0-15HU，增强扫描未见强化；余肝实质密度均匀，未见异常强化。
+{title:DIAGNOSE,诊断}
+肝右叶低密度病变，考虑肝囊肿。
+{title:ADVICE,建议}
+良性病变可能大，建议随诊。
+{title:VIEWUNDERMICROSCOPE,镜下见}
+]]></CONTENT>
+    </Item>
+
+    <Item>
+      <TID>107</TID>
+      <USERID></USERID>
+      <PID>1</PID>
+      <TITLE>腰椎间盘 CT（示例）</TITLE>
+      <STUDYDEVICEID>1</STUDYDEVICEID>
+      <CONTENTCONTENTS>1</CONTENTCONTENTS>
+      <FREQUENTUSE>0</FREQUENTUSE>
+      <CONTENT><![CDATA[{title:DESCRIBE,描述}
+腰椎生理曲度存在，椎体边缘可见轻度骨质增生；L4/5 椎间盘向周围膨出，相应硬膜囊前缘受压；椎管内未见明显占位，椎旁软组织未见明显异常。
+{title:DIAGNOSE,诊断}
+腰椎退行性改变；L4/5 椎间盘膨出。
+{title:ADVICE,建议}
+请结合临床症状，必要时专科随诊。
+{title:VIEWUNDERMICROSCOPE,镜下见}
+]]></CONTENT>
+    </Item>
+
+  </Item>
+</root>

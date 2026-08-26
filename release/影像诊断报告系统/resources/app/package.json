@@ -1,0 +1,6 @@
+﻿{
+    "main":  "electron/main.cjs",
+    "author":  "小马医",
+    "name":  "radiology-report-system",
+    "version":  "1.0.0"
+}
