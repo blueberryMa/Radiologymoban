@@ -1,0 +1,9 @@
+node_modules/
+dist/
+release/
+*.log
+.vite/
+*.hospital-backup.xml
+Thumbs.db
+.DS_Store
+*.lnk
